@@ -12,3 +12,4 @@ class Book(Base):
     summary = Column(Text, nullable=True)
     subjects = Column(Text, nullable=True)      # CSV ou JSON string
     download_count = Column(Integer, default=0)
+    cover_image = Column(String(500), nullable=True)
